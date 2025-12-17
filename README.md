@@ -1,13 +1,11 @@
-#AI Automation Project
-For future
+#1st Project on Excel programming
 
 ## Features
 - File processing
-- API integration
-- Automation logic
+- Data management
 
 ## Tech stack
 - Python
 
 ## Status
-In progress
+Completed
